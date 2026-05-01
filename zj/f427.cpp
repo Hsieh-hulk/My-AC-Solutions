@@ -1,0 +1,8 @@
+#include <iostream>
+using namespace std;
+int main() {
+    short pi[15] = {1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3};
+    short n;
+    cin >> n;
+    cout << pi[n - 1];
+}

@@ -1,0 +1,33 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+int main() {
+	int n;
+	cin >> n;
+
+	for(int i=1; i<=n; i++) {
+		for(int j=i; j<=n; j++) {
+			cout << ' ';
+		}
+		for(int k=1; k<=i; k++) {
+			cout <<"* ";
+		}
+		cout << '\n';
+	}
+
+	for(int i=1; i<=n/2; i++) {
+		for(int j=1; j<n; j++) {
+			cout << ' ';
+		}
+		cout << "| |";
+		cout << '\n';
+	}
+
+	cout <<'\\';
+	for(int i=1; i<n*2-2; i++) {
+		cout << '_';
+	}
+	cout << '/';
+
+	return 0;
+}
